@@ -1,0 +1,85 @@
+{
+  "url": "http://127.0.0.1:5174/",
+  "executablePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "steps": {
+    "synthPhotos": [
+      {
+        "id": "zhu-square-a-p1",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "id": "zhu-square-a-p2",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "id": "zhu-square-a-p3",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "id": "zhu-square-a-p4",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "id": "zhu-square-a-p5",
+        "w": 1400,
+        "h": 1400
+      }
+    ],
+    "alignments": [
+      {
+        "id": "zhu-square-a-p1",
+        "iou": 0.895,
+        "theta": 4
+      },
+      {
+        "id": "zhu-square-a-p2",
+        "iou": 0.975,
+        "theta": 4
+      },
+      {
+        "id": "zhu-square-a-p3",
+        "iou": 0.947,
+        "theta": -3.4
+      },
+      {
+        "id": "zhu-square-a-p4",
+        "iou": 0.948,
+        "theta": -9
+      },
+      {
+        "id": "zhu-square-a-p5",
+        "iou": 0.938,
+        "theta": 8
+      }
+    ],
+    "dto": {
+      "mode": "zhu",
+      "featureCount": 15,
+      "keep": 13,
+      "nodeStats": {
+        "pixelTraceNodes": 17540,
+        "exportedAnchorNodes": 792,
+        "exportedCoordinateNodes": 1674,
+        "reductionRatio": 0.9548460661345496
+      },
+      "svgHasPath": true,
+      "svgLength": 23573
+    },
+    "toggle": {
+      "before": "keep",
+      "afterFirst": "remove"
+    },
+    "export": {
+      "svgButtonDisabled": false,
+      "reportCards": 10,
+      "reportTables": 2,
+      "pageTextHasBenchmark": true
+    }
+  },
+  "errors": [],
+  "ok": true
+}
